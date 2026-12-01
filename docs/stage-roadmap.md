@@ -1,11 +1,10 @@
 # GrantTracker Stage Roadmap
 
-Current stage: 54
+Current stage: 55
 Target stages: 61
 
 ## Upcoming Focus
 
-- Stage 54: Document privacy notes
 - Stage 55: Add sample data notes
 - Stage 56: Record dependency notes
 - Stage 57: Add contribution notes
